@@ -5,9 +5,6 @@ two players, by **Edwin RodMen**.
 
 <img src="world-dance-tour-box-front.png" width="560" alt="Rayo and Chispa: World Dance Tour, box front">
 
-> **Almost there.** The game file is getting its last fixes and will be added to
-> this page.
-
 Rayo and Chispa tour the world in a painted bus and put on a show in nine
 cities, each with its own dance, outfits and original song. Arrows fall in time
 with the music. Hit them on the beat, get the crowd going wild, and collect a
@@ -120,9 +117,10 @@ Two pictures of the cover are ready for your game library:
 
 ### Saving
 
-The game saves by itself after every song: your stickers, your stars, the best
-score for each city and level, and the TV timing. This is a battery save, so it
-is still there after you close the emulator or switch the console off.
+The game saves by itself after every finished song: your stickers, your stars and
+the best score for each city and level. The TV timing is saved when you leave
+its screen. This is a battery save, so it is still there after you close the
+emulator or switch the console off.
 
 ## Verify your download
 
@@ -147,9 +145,10 @@ Run it from inside this folder. Every file should report `OK`.
 
 ## Tested on
 
-The author has played the game on a **Super NES Classic Mini** and in **ares** on
-a Mac. Automated tests play every song from start to finish in **Mesen**,
-**ares** and **Snes9x**, the emulator inside Delta. Original Super NES hardware,
+Automated tests played every song from start to finish with this exact file in
+**Mesen**, **ares** and **Snes9x**, the emulator inside Delta. The author played
+a slightly earlier build on a **Super NES Classic Mini**, where it ran without
+slowdowns, and earlier versions in **ares** on a Mac. Original Super NES hardware,
 flash cartridges and PAL consoles have not been tried.
 
 ## Licence
