@@ -98,7 +98,7 @@ remembers it. **Left** and **Right** change it by hand.
 
 ## Play it
 
-Download `world-dance-tour.sfc`. It is an ordinary headerless NTSC Super NES
+Download [`world-dance-tour.sfc`](https://github.com/VibezZzCoder/World-Dance-Tour-SNES/releases/latest/download/world-dance-tour.sfc). It is an ordinary headerless NTSC Super NES
 ROM: 4 MB, LoROM, with 2 KB of battery-backed save memory and no enhancement
 chip.
 
@@ -134,7 +134,7 @@ Run it from inside this folder. Every file should report `OK`.
 
 | File | |
 |---|---|
-| `world-dance-tour.sfc` | The game |
+| [`world-dance-tour.sfc`](https://github.com/VibezZzCoder/World-Dance-Tour-SNES/releases/latest/download/world-dance-tour.sfc) | The game |
 | `world-dance-tour-box-front.png` | Box front |
 | `media/` | Screenshots from the game, and the two small covers |
 | `SHA256SUMS.txt` | Checksums for every file |
