@@ -145,11 +145,13 @@ Run it from inside this folder. Every file should report `OK`.
 
 ## Tested on
 
+The author plays the game on a **Super NES Classic Mini** and in **Delta** on an
+iPhone: it runs smoothly on both, with no slowdowns and no sound problems.
+Earlier versions were also played in **ares** on a Mac.
+
 Automated tests played every song from start to finish with this exact file in
-**Mesen**, **ares** and **Snes9x**, the emulator inside Delta. The author played
-a slightly earlier build on a **Super NES Classic Mini**, where it ran without
-slowdowns, and earlier versions in **ares** on a Mac. Original Super NES hardware,
-flash cartridges and PAL consoles have not been tried.
+**Mesen**, **ares** and **Snes9x**, the emulator inside Delta. Original Super NES
+hardware, flash cartridges and PAL consoles have not been tried.
 
 ## Licence
 
